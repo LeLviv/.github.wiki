@@ -24,6 +24,8 @@ Edit the PR title directly on GitHub to match `<type>(<scope>): <subject> [TICKE
 feat(auth): add login endpoint [LEV-123]
 ```
 
+Allowed types: `build`, `chore`, `ci`, `docs`, `feat`, `fix`, `perf`, `refactor`, `style`, `test`.
+
 ## Commit messages
 
 Last commit:
